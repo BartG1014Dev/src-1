@@ -2364,6 +2364,7 @@ static ActEntry g_ActList[] =
 	{ "persistence", ACT_GMOD_TAUNT_PERSISTENCE },
 	{ "muscle", ACT_GMOD_TAUNT_MUSCLE },
 	{ "laugh", ACT_GMOD_TAUNT_LAUGH },
+	{ "zombie", ACT_GMOD_GESTURE_TAUNT_ZOMBIE },
 	{ "point", ACT_GMOD_GESTURE_POINT },
 	{ "cheer", ACT_GMOD_TAUNT_CHEER },
 	{ "dance", ACT_GMOD_TAUNT_DANCE },
